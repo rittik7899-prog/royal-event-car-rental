@@ -1,0 +1,33 @@
+{
+  "name": "royal-event-car-rental",
+  "version": "1.0.0",
+  "description": "Production-ready Event Management & Luxury Car Rental website with Node.js/Express backend and Vanilla HTML/CSS/JS frontend.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js"
+  },
+  "keywords": [
+    "event-management",
+    "wedding-decoration",
+    "car-rental",
+    "express",
+    "vanilla-js"
+  ],
+  "author": "Royal Event & Car Rental",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "express-rate-limit": "^7.4.0",
+    "helmet": "^7.1.0",
+    "nodemailer": "^6.9.15"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.4"
+  }
+}
