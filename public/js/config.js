@@ -6,10 +6,10 @@
 window.ROYAL_CONFIG = {
   businessName: 'Royal Event & Car Rental',
   tagline: 'Luxury Events & Chauffeur-Driven Cars',
-  phoneDisplay: '+91 98300 00000',
-  phoneRaw: '+919830000000',
-  whatsappNumber: '919830000000', // Country code + 10-digit number, no + or spaces
-  email: 'info@royaleventcarrental.in',
+  phoneDisplay: '+91 7865025360',
+  phoneRaw: '+917865025360',
+  whatsappNumber: '+917865025360', // Country code + 10-digit number, no + or spaces
+  email: 'rittik7899@gmail.com',
   address: '42B Park Street, Near Park Hotel, Kolkata, West Bengal 700016',
   workingHours: 'Open Daily: 8:00 AM – 10:00 PM (24/7 Car Support)',
   googleMapsEmbedUrl:
