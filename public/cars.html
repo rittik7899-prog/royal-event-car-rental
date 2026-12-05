@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Luxury Car Rental &amp; Fleet | Royal Event &amp; Car Rental</title>
+  <meta name="description" content="Book chauffeur-driven luxury wedding cars, airport pickup & drop, outstation SUVs, and executive city sedans with Royal Event & Car Rental." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+</head>
+<body>
+  <div id="site-header-mount"></div>
+
+  <main id="main-content">
+    <section class="page-banner">
+      <div class="container">
+        <span class="section-eyebrow">Chauffeur-Driven Fleet</span>
+        <h1>Luxury <span class="gold-text">Car Rental</span></h1>
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="index.html">Home</a> <span>/</span> <span>Car Rental</span>
+        </nav>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="filter-bar" id="carFilters" role="tablist" aria-label="Filter Cars">
+          <button type="button" class="filter-btn active" data-filter="All">All Vehicles</button>
+          <button type="button" class="filter-btn" data-filter="Luxury Sedan">Luxury Sedans</button>
+          <button type="button" class="filter-btn" data-filter="SUV">Premium SUVs</button>
+          <button type="button" class="filter-btn" data-filter="MPV">Executive MPVs</button>
+          <button type="button" class="filter-btn" data-filter="Comfort">Comfort Sedans</button>
+        </div>
+
+        <div class="grid-3" id="allCarsGrid"></div>
+      </div>
+    </section>
+
+    <section class="section section-alt">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Travel Packages</span>
+          <h2 class="section-title">Tailored <span class="gold-text">Rental Options</span></h2>
+        </div>
+
+        <div class="grid-3">
+          <article class="glass-card feature-card reveal">
+            <h3 class="card-title">Wedding &amp; Bridal Cars</h3>
+            <p class="card-desc">Fresh floral ribbon decoration, uniformed chauffeur, and punctual venue arrival for groom &amp; bride entries.</p>
+            <button type="button" class="btn btn-outline btn-sm" data-open-enquiry="Wedding Car Rental">Book Wedding Car</button>
+          </article>
+          <article class="glass-card feature-card reveal">
+            <h3 class="card-title">Airport Pickup &amp; Drop</h3>
+            <p class="card-desc">24/7 flight-tracked transfers with placard welcome and spacious luggage capacity for guests and executives.</p>
+            <button type="button" class="btn btn-outline btn-sm" data-open-enquiry="Airport Pickup & Drop">Book Airport Transfer</button>
+          </article>
+          <article class="glass-card feature-card reveal">
+            <h3 class="card-title">Outstation &amp; Local City</h3>
+            <p class="card-desc">Flexible 8hr/80km city packages and multi-day outstation SUV/Sedan bookings with transparent per-km rates.</p>
+            <button type="button" class="btn btn-outline btn-sm" data-open-enquiry="Outstation / Local Car Rental">Request Travel Quote</button>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer-mount"></div>
+
+  <script src="js/config.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/services.js"></script>
+  <script src="js/forms.js"></script>
+</body>
+</html>

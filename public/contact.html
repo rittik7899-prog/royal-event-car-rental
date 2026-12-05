@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact Us | Royal Event &amp; Car Rental</title>
+  <meta name="description" content="Get in touch with Royal Event & Car Rental for wedding decoration quotes, birthday themes, and luxury car bookings. Call, WhatsApp, or visit us." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+</head>
+<body>
+  <div id="site-header-mount"></div>
+
+  <main id="main-content">
+    <section class="page-banner">
+      <div class="container">
+        <span class="section-eyebrow">Get In Touch</span>
+        <h1>Contact <span class="gold-text">Our Team</span></h1>
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="index.html">Home</a> <span>/</span> <span>Contact</span>
+        </nav>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container grid-2">
+        <!-- Contact Form -->
+        <div class="glass-card reveal" style="padding: 32px;">
+          <span class="section-eyebrow">Send An Enquiry</span>
+          <h2 style="font-size: 1.8rem; margin-bottom: 8px;">Request a Free Consultation</h2>
+          <p style="color: var(--text-secondary); font-size: 0.9rem; margin-bottom: 22px;">
+            Fill out the form below and our event or fleet coordinator will call you back shortly.
+          </p>
+
+          <form id="contactEnquiryForm" novalidate>
+            <div class="form-grid">
+              <div class="form-group">
+                <label for="cName">Full Name *</label>
+                <input type="text" id="cName" name="name" class="form-control" placeholder="Your full name" required />
+                <span class="error-text" data-error-for="name"></span>
+              </div>
+              <div class="form-group">
+                <label for="cPhone">10-Digit Mobile Number *</label>
+                <input type="tel" id="cPhone" name="phone" class="form-control" placeholder="e.g., 9830012345" maxlength="13" required />
+                <span class="error-text" data-error-for="phone"></span>
+              </div>
+              <div class="form-group">
+                <label for="cEmail">Email (Optional)</label>
+                <input type="email" id="cEmail" name="email" class="form-control" placeholder="you@example.com" />
+                <span class="error-text" data-error-for="email"></span>
+              </div>
+              <div class="form-group">
+                <label for="cService">Service / Event Type *</label>
+                <select id="cService" name="service" class="form-control" required>
+                  <option value="">Select a service...</option>
+                  <option value="Wedding Decoration">Wedding Decoration</option>
+                  <option value="Birthday Party">Birthday Party</option>
+                  <option value="Anniversary & Engagement">Anniversary &amp; Engagement</option>
+                  <option value="Corporate & Other Events">Corporate &amp; Other Events</option>
+                  <option value="Luxury Car Rental">Luxury Car Rental</option>
+                  <option value="Wedding Car Rental">Wedding Car Rental</option>
+                  <option value="Airport Pickup & Drop">Airport Pickup &amp; Drop</option>
+                  <option value="Outstation / Local Car Rental">Outstation / Local Car Rental</option>
+                </select>
+                <span class="error-text" data-error-for="service"></span>
+              </div>
+              <div class="form-group">
+                <label for="cDate">Event / Travel Date *</label>
+                <input type="date" id="cDate" name="eventDate" class="form-control" required />
+                <span class="error-text" data-error-for="eventDate"></span>
+              </div>
+              <div class="form-group">
+                <label for="cLocation">Location / City *</label>
+                <input type="text" id="cLocation" name="location" class="form-control" placeholder="e.g., Kolkata" required />
+                <span class="error-text" data-error-for="location"></span>
+              </div>
+              <div class="form-group full">
+                <label for="cMessage">Message</label>
+                <textarea id="cMessage" name="message" class="form-control" rows="4" placeholder="Share event venue, guest count, or car model preference..."></textarea>
+                <span class="error-text" data-error-for="message"></span>
+              </div>
+            </div>
+
+            <button type="submit" class="btn btn-gold" style="width: 100%; margin-top: 8px;">Submit Enquiry</button>
+          </form>
+
+          <div class="form-success" id="contactFormSuccess">
+            <div class="success-check">&#10003;</div>
+            <h3 style="font-size: 1.5rem; margin-bottom: 8px;">Thank you! We will contact you shortly.</h3>
+            <p style="color: var(--text-secondary); font-size: 0.92rem; margin-bottom: 20px;">
+              Your enquiry has been saved. You can also send these details directly on WhatsApp.
+            </p>
+            <div style="display: flex; gap: 12px; justify-content: center; flex-wrap: wrap;">
+              <a href="#" id="contactWhatsappHandoff" target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp">
+                Send enquiry on WhatsApp
+              </a>
+              <button type="button" class="btn btn-outline" id="resetContactFormBtn">Send Another</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Direct Contact & Google Map -->
+        <div style="display: flex; flex-direction: column; gap: 24px;">
+          <div class="glass-card reveal" style="padding: 32px;">
+            <span class="section-eyebrow">Direct Reach</span>
+            <h2 style="font-size: 1.7rem; margin-bottom: 18px;">Visit or Call Us</h2>
+            <ul class="footer-links" style="margin-bottom: 20px;">
+              <li><strong>Phone:</strong> <a href="tel:+919830000000" data-config-tel data-config-phone-text style="color: var(--gold-light);">+91 98300 00000</a></li>
+              <li><strong>Email:</strong> <a href="mailto:info@royaleventcarrental.in" data-config-email-text>info@royaleventcarrental.in</a></li>
+              <li><strong>Address:</strong> <span data-config-address-text style="color: var(--text-secondary);">42B Park Street, Near Park Hotel, Kolkata, West Bengal 700016</span></li>
+            </ul>
+            <div style="display: flex; gap: 12px; flex-wrap: wrap;">
+              <a href="tel:+919830000000" data-config-tel class="btn btn-gold btn-sm">&#9742; Call Now</a>
+              <a href="https://wa.me/919830000000" data-config-wa target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp btn-sm">&#128172; WhatsApp Us</a>
+            </div>
+          </div>
+
+          <div class="glass-card reveal" style="overflow: hidden; min-height: 320px;">
+            <iframe
+              id="googleMapFrame"
+              title="Royal Event & Car Rental Location Map"
+              src="https://www.google.com/maps?q=Park+Street,+Kolkata,+West+Bengal&output=embed"
+              width="100%"
+              height="340"
+              style="border: 0; display: block;"
+              allowfullscreen=""
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade">
+            </iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer-mount"></div>
+
+  <script src="js/config.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/forms.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const frame = document.getElementById('googleMapFrame');
+      if (frame && window.ROYAL_CONFIG && window.ROYAL_CONFIG.googleMapsEmbedUrl) {
+        frame.src = window.ROYAL_CONFIG.googleMapsEmbedUrl;
+      }
+    });
+  </script>
+</body>
+</html>

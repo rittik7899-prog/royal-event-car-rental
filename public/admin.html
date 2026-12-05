@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Admin Panel | Royal Event &amp; Car Rental</title>
+  <meta name="robots" content="noindex, nofollow" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+</head>
+<body>
+  <div id="site-header-mount"></div>
+
+  <main id="main-content" class="section" style="padding-top: 130px; min-height: 82vh;">
+    <div class="container">
+      <!-- Admin Login View -->
+      <section id="adminLoginView" style="max-width: 440px; margin: 40px auto;">
+        <div class="glass-card" style="padding: 32px;">
+          <span class="section-eyebrow">Protected Area</span>
+          <h1 style="font-size: 1.9rem; margin-bottom: 8px;">Admin Portal</h1>
+          <p style="color: var(--text-secondary); font-size: 0.9rem; margin-bottom: 22px;">
+            Enter the admin password configured in your server <code>.env</code> file.
+          </p>
+          <form id="adminLoginForm">
+            <div class="form-group">
+              <label for="adminPasswordInput">Admin Password</label>
+              <input type="password" id="adminPasswordInput" class="form-control" placeholder="Enter admin password" required />
+              <span class="error-text" id="adminLoginError"></span>
+            </div>
+            <button type="submit" class="btn btn-gold" style="width: 100%; margin-top: 8px;">Sign In</button>
+          </form>
+        </div>
+      </section>
+
+      <!-- Admin Dashboard View -->
+      <section id="adminDashboardView" style="display: none;">
+        <div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 16px; margin-bottom: 24px;">
+          <div>
+            <span class="section-eyebrow">Enquiry Management</span>
+            <h1 style="font-size: 2rem;">Customer Enquiries <span id="adminCountBadge" class="card-tag" style="vertical-align: middle; margin-left: 8px;">0</span></h1>
+          </div>
+          <div style="display: flex; gap: 10px; flex-wrap: wrap;">
+            <button type="button" id="adminExportCsvBtn" class="btn btn-gold btn-sm">Export CSV</button>
+            <button type="button" id="adminLogoutBtn" class="btn btn-outline btn-sm">Logout</button>
+          </div>
+        </div>
+
+        <div class="glass-card" style="padding: 18px; margin-bottom: 24px;">
+          <div style="display: flex; flex-wrap: wrap; gap: 14px;">
+            <input type="search" id="adminSearchInput" class="form-control" style="flex: 1; min-width: 220px;" placeholder="Search by name, phone, city, or service..." />
+            <select id="adminStatusFilter" class="form-control" style="width: 180px;">
+              <option value="All">All Statuses</option>
+              <option value="New">New</option>
+              <option value="Contacted">Contacted</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="admin-table-wrap glass-card">
+          <table class="admin-table">
+            <thead>
+              <tr>
+                <th>Client</th>
+                <th>Contact</th>
+                <th>Service</th>
+                <th>Event Date</th>
+                <th>Location &amp; Notes</th>
+                <th>Status</th>
+                <th>Actions</th>
+              </tr>
+            </thead>
+            <tbody id="adminTableBody"></tbody>
+          </table>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <div id="site-footer-mount"></div>
+
+  <script src="js/config.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/forms.js"></script>
+  <script src="js/admin.js"></script>
+</body>
+</html>
