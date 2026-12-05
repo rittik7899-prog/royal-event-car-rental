@@ -1,0 +1,62 @@
+[
+  {
+    "id": "gal-1",
+    "title": "Royal Floral Mandap & Stage",
+    "category": "Wedding",
+    "image": "https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=900&q=80"
+  },
+  {
+    "id": "gal-2",
+    "title": "Crystal Chandelier Reception",
+    "category": "Wedding",
+    "image": "https://images.unsplash.com/photo-1511795409834-ef04bbd61622?auto=format&fit=crop&w=900&q=80"
+  },
+  {
+    "id": "gal-3",
+    "title": "Golden Fairy Light Entrance",
+    "category": "Wedding",
+    "image": "https://images.unsplash.com/photo-1465495976277-4387d4b0b4c6?auto=format&fit=crop&w=900&q=80"
+  },
+  {
+    "id": "gal-4",
+    "title": "Kids Theme Balloon Extravaganza",
+    "category": "Birthday",
+    "image": "https://images.unsplash.com/photo-1530103862676-de8c9debad1d?auto=format&fit=crop&w=900&q=80"
+  },
+  {
+    "id": "gal-5",
+    "title": "Designer Cake Table & Backdrop",
+    "category": "Birthday",
+    "image": "https://images.unsplash.com/photo-1464349153735-7db50ed83c84?auto=format&fit=crop&w=900&q=80"
+  },
+  {
+    "id": "gal-6",
+    "title": "Romantic Couple Stage Setup",
+    "category": "Engagement",
+    "image": "https://images.unsplash.com/photo-1519225421980-715cb0215aed?auto=format&fit=crop&w=900&q=80"
+  },
+  {
+    "id": "gal-7",
+    "title": "Candlelit Anniversary Dinner",
+    "category": "Engagement",
+    "image": "https://images.unsplash.com/photo-1522673607200-164d1b6ce486?auto=format&fit=crop&w=900&q=80"
+  },
+  {
+    "id": "gal-8",
+    "title": "Corporate Gala & Award Night",
+    "category": "Corporate",
+    "image": "https://images.unsplash.com/photo-1540575467063-178a50c2df87?auto=format&fit=crop&w=900&q=80"
+  },
+  {
+    "id": "gal-9",
+    "title": "Mercedes-Benz Wedding Fleet",
+    "category": "Cars",
+    "image": "https://images.unsplash.com/photo-1618843479313-40f8afb4b4d8?auto=format&fit=crop&w=900&q=80"
+  },
+  {
+    "id": "gal-10",
+    "title": "BMW 5 Series VIP Arrival",
+    "category": "Cars",
+    "image": "https://images.unsplash.com/photo-1555215695-3004980ad54e?auto=format&fit=crop&w=900&q=80"
+  }
+]

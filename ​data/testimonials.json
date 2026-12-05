@@ -1,0 +1,34 @@
+[
+  {
+    "id": "t-1",
+    "name": "Ananya & Rohan Sharma",
+    "event": "Royal Wedding & Bridal Car",
+    "city": "Kolkata",
+    "rating": 5,
+    "quote": "Royal Event & Car Rental turned our mandap and reception into a dream. The floral entrance and decorated Mercedes arrived right on schedule. Every guest was mesmerized!"
+  },
+  {
+    "id": "t-2",
+    "name": "Vikramaditya Mehta",
+    "event": "Corporate Annual Gala",
+    "city": "Salt Lake, Kolkata",
+    "rating": 5,
+    "quote": "From stage lighting and LED backdrops to VIP Innova and BMW airport pickups for our directors, their team handled everything with zero stress and complete professionalism."
+  },
+  {
+    "id": "t-3",
+    "name": "Priya Chatterjee",
+    "event": "Son's 1st Birthday Party",
+    "city": "Howrah",
+    "rating": 5,
+    "quote": "The pastel balloon arch, custom cake table, and candid photographer were beyond our expectations. Warm, punctual, and genuinely caring team!"
+  },
+  {
+    "id": "t-4",
+    "name": "Arjun & Meera Nair",
+    "event": "25th Anniversary Celebration",
+    "city": "Siliguri",
+    "rating": 5,
+    "quote": "We booked them for our parents' 25th anniversary stage and a Fortuner for outstation family travel. Everything looked luxurious and felt effortless."
+  }
+]

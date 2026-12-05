@@ -1,0 +1,138 @@
+[
+  {
+    "id": "wedding-decoration",
+    "category": "Wedding Decoration",
+    "title": "Royal Wedding Decoration",
+    "shortDesc": "Bespoke mandaps, floral stages, ambient lighting, and grand palace-style entrances tailored to your wedding theme.",
+    "fullDesc": "Transform your wedding venue into a timeless royal sanctuary. From traditional marigold and jasmine mandaps to contemporary crystal-draped stages, our designers craft every detail—lighting, floral arches, walkways, and seating—with precision and grace.",
+    "priceRange": "Starting ₹45,000",
+    "duration": "Full Event Setup",
+    "image": "https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=1000&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=1000&q=80",
+      "https://images.unsplash.com/photo-1511795409834-ef04bbd61622?auto=format&fit=crop&w=1000&q=80",
+      "https://images.unsplash.com/photo-1465495976277-4387d4b0b4c6?auto=format&fit=crop&w=1000&q=80"
+    ],
+    "features": [
+      "Stage Decoration",
+      "Lighting & Chandeliers",
+      "Fresh Flower Decoration",
+      "Grand Entrance Decoration",
+      "Traditional & Modern Mandap Decoration"
+    ],
+    "highlights": [
+      "Custom 3D theme consultation before setup",
+      "Fresh seasonal blooms sourced daily",
+      "Dedicated on-site decor coordinator"
+    ]
+  },
+  {
+    "id": "birthday-party",
+    "category": "Birthday Party",
+    "title": "Luxury Birthday Celebrations",
+    "shortDesc": "Vibrant balloon installations, custom kids themes, designer cake tables, and candid birthday photography.",
+    "fullDesc": "Whether it is a milestone first birthday, a superhero-themed kids bash, or an elegant 50th evening gala, we handle creative balloon backdrops, themed props, cake table styling, and professional photography so you can enjoy every moment.",
+    "priceRange": "Starting ₹12,000",
+    "duration": "4 - 8 Hours",
+    "image": "https://images.unsplash.com/photo-1530103862676-de8c9debad1d?auto=format&fit=crop&w=1000&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1530103862676-de8c9debad1d?auto=format&fit=crop&w=1000&q=80",
+      "https://images.unsplash.com/photo-1464349153735-7db50ed83c84?auto=format&fit=crop&w=1000&q=80",
+      "https://images.unsplash.com/photo-1513151233558-d860c5398176?auto=format&fit=crop&w=1000&q=80"
+    ],
+    "features": [
+      "Stage Decoration",
+      "Organic Balloon Decoration",
+      "Kids Birthday Themes",
+      "Designer Cake Table Decoration",
+      "Birthday Photography & Reels"
+    ],
+    "highlights": [
+      "50+ curated themes for kids and adults",
+      "Child-safe, non-toxic helium & foil balloons",
+      "Same-day highlight photos available"
+    ]
+  },
+  {
+    "id": "anniversary-engagement",
+    "category": "Anniversary & Engagement",
+    "title": "Anniversary & Engagement",
+    "shortDesc": "Romantic couple stages, ring ceremony backdrops, candlelit room setups, and intimate anniversary decor.",
+    "fullDesc": "Celebrate love and milestones in unforgettable style. We design dreamy engagement stages, floral ring-ceremony arches, fairy-light canopies, and private romantic room setups with rose petals, candles, and personalized monograms.",
+    "priceRange": "Starting ₹15,000",
+    "duration": "4 - 6 Hours",
+    "image": "https://images.unsplash.com/photo-1519225421980-715cb0215aed?auto=format&fit=crop&w=1000&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1519225421980-715cb0215aed?auto=format&fit=crop&w=1000&q=80",
+      "https://images.unsplash.com/photo-1522673607200-164d1b6ce486?auto=format&fit=crop&w=1000&q=80",
+      "https://images.unsplash.com/photo-1515934751635-c81c6bc9a2d8?auto=format&fit=crop&w=1000&q=80"
+    ],
+    "features": [
+      "Engagement Decoration",
+      "Anniversary Party Setup",
+      "Romantic Room Decoration",
+      "Couple Stage Decoration"
+    ],
+    "highlights": [
+      "Custom neon & acrylic couple signage",
+      "Warm ambient fairy lights & candle styling",
+      "Discreet, punctual surprise setup team"
+    ]
+  },
+  {
+    "id": "other-events",
+    "category": "Other Events",
+    "title": "Corporate & Cultural Events",
+    "shortDesc": "Polished corporate galas, grand receptions, baby showers, naming ceremonies, housewarmings, and festival decor.",
+    "fullDesc": "From high-profile corporate conferences and wedding receptions to sacred Indian family ceremonies—baby showers (Godh Bharai), naming ceremonies (Namkaran), housewarmings (Griha Pravesh), and festive Diwali/Durga Puja decor—our team delivers seamless execution.",
+    "priceRange": "Starting ₹18,000",
+    "duration": "Custom Package",
+    "image": "https://images.unsplash.com/photo-1540575467063-178a50c2df87?auto=format&fit=crop&w=1000&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1540575467063-178a50c2df87?auto=format&fit=crop&w=1000&q=80",
+      "https://images.unsplash.com/photo-1505373877841-8d25f7d46678?auto=format&fit=crop&w=1000&q=80",
+      "https://images.unsplash.com/photo-1511578314322-379afb476865?auto=format&fit=crop&w=1000&q=80"
+    ],
+    "features": [
+      "Corporate Events & Conferences",
+      "Grand Reception Decoration",
+      "Baby Shower (Godh Bharai)",
+      "Naming Ceremony (Namkaran)",
+      "Housewarming Ceremony (Griha Pravesh)",
+      "Festival Decoration"
+    ],
+    "highlights": [
+      "Brand-aligned stage & AV coordination for corporates",
+      "Authentic traditional floral & brass accents",
+      "End-to-end vendor & timeline management"
+    ]
+  },
+  {
+    "id": "car-rental",
+    "category": "Car Rental",
+    "title": "Luxury & Chauffeur Car Rental",
+    "shortDesc": "Chauffeur-driven luxury sedans, decorated wedding cars, spacious SUVs, airport transfers, and outstation travel.",
+    "fullDesc": "Arrive in regal comfort with our well-maintained fleet of luxury sedans, premium SUVs, and decorated bridal cars. Every vehicle comes with a uniformed, experienced chauffeur, punctual pickup, and transparent pricing for local, airport, wedding, and outstation journeys.",
+    "priceRange": "Starting ₹2,500 / day",
+    "duration": "Hourly / Daily / Outstation",
+    "image": "https://images.unsplash.com/photo-1563720223185-11003d516935?auto=format&fit=crop&w=1000&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1563720223185-11003d516935?auto=format&fit=crop&w=1000&q=80",
+      "https://images.unsplash.com/photo-1555215695-3004980ad54e?auto=format&fit=crop&w=1000&q=80",
+      "https://images.unsplash.com/photo-1549317661-bd82d8be63c6?auto=format&fit=crop&w=1000&q=80"
+    ],
+    "features": [
+      "Luxury Car Rental",
+      "Decorated Wedding Car Rental",
+      "Airport Pickup and Drop",
+      "Outstation Car Rental",
+      "Local City Travel",
+      "SUV and Sedan Booking"
+    ],
+    "highlights": [
+      "24/7 punctual airport & railway transfers",
+      "Complimentary fresh floral ribbon for wedding cars",
+      "Sanitized, GPS-tracked fleet with verified chauffeurs"
+    ]
+  }
+]

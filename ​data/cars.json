@@ -1,0 +1,74 @@
+[
+  {
+    "id": "mercedes-e-class",
+    "name": "Mercedes-Benz E-Class",
+    "category": "Luxury Sedan",
+    "tag": "Wedding Favorite",
+    "seats": "4 Passengers",
+    "transmission": "Automatic",
+    "fuel": "Diesel / Petrol",
+    "rate": "₹12,500 / day",
+    "description": "Executive luxury sedan with plush leather interiors, ambient cabin lighting, and complimentary fresh floral wedding ribbon.",
+    "image": "https://images.unsplash.com/photo-1618843479313-40f8afb4b4d8?auto=format&fit=crop&w=900&q=80"
+  },
+  {
+    "id": "bmw-5-series",
+    "name": "BMW 5 Series",
+    "category": "Luxury Sedan",
+    "tag": "VIP & Baraat",
+    "seats": "4 Passengers",
+    "transmission": "Automatic",
+    "fuel": "Petrol",
+    "rate": "₹14,000 / day",
+    "description": "Sleek, commanding presence ideal for groom entries, corporate VIPs, and red-carpet arrivals with uniformed chauffeur.",
+    "image": "https://images.unsplash.com/photo-1555215695-3004980ad54e?auto=format&fit=crop&w=900&q=80"
+  },
+  {
+    "id": "audi-a6",
+    "name": "Audi A6 Matrix",
+    "category": "Luxury Sedan",
+    "tag": "Bridal Entry",
+    "seats": "4 Passengers",
+    "transmission": "Automatic",
+    "fuel": "Petrol",
+    "rate": "₹11,500 / day",
+    "description": "Refined elegance and whisper-quiet ride quality, popular for bridal entries, anniversary surprises, and airport VIP transfers.",
+    "image": "https://images.unsplash.com/photo-1606664515524-ed2f786a0bd6?auto=format&fit=crop&w=900&q=80"
+  },
+  {
+    "id": "toyota-fortuner",
+    "name": "Toyota Fortuner Legender",
+    "category": "Premium SUV",
+    "tag": "Outstation & VIP",
+    "seats": "7 Passengers",
+    "transmission": "Automatic",
+    "fuel": "Diesel",
+    "rate": "₹6,500 / day",
+    "description": "Bold 7-seater SUV built for effortless outstation family trips, convoy arrivals, and long-distance highway comfort.",
+    "image": "https://images.unsplash.com/photo-1519641471654-76ce0107ad1b?auto=format&fit=crop&w=900&q=80"
+  },
+  {
+    "id": "innova-crysta",
+    "name": "Toyota Innova Crysta",
+    "category": "Executive MPV",
+    "tag": "Airport & Family",
+    "seats": "7 Passengers",
+    "transmission": "Manual / Auto",
+    "fuel": "Diesel",
+    "rate": "₹3,500 / day",
+    "description": "India's most trusted executive MPV with captain seats, generous luggage space, and reliable 24/7 airport & city service.",
+    "image": "https://images.unsplash.com/photo-1549317661-bd82d8be63c6?auto=format&fit=crop&w=900&q=80"
+  },
+  {
+    "id": "honda-city",
+    "name": "Honda City ZX",
+    "category": "Comfort Sedan",
+    "tag": "City & Airport",
+    "seats": "4 Passengers",
+    "transmission": "Automatic",
+    "fuel": "Petrol",
+    "rate": "₹2,500 / day",
+    "description": "Smart, comfortable sedan for daily city travel, guest pickups, business meetings, and punctual airport drops.",
+    "image": "https://images.unsplash.com/photo-1580273916550-e323be2ae537?auto=format&fit=crop&w=900&q=80"
+  }
+]
